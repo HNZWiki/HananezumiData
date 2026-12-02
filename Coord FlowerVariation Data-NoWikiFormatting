@@ -7614,7 +7614,7 @@ FlowerVariationOds data
 	AP: 70
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 86
+	AP:✅ 86
 -
 	theme: (Mult#2 Doll's Festival) 408
 	AP: 5
@@ -7721,7 +7721,7 @@ FlowerVariationOds data
 	AP: 70
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 86
+	AP:✅ 86
 -
 	theme: (Mult#2 Doll's Festival) 408
 	AP: 5
@@ -7828,7 +7828,7 @@ FlowerVariationOds data
 	AP: 70
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 86
+	AP:✅ 86
 -
 	theme: (Mult#2: Dumpling over flowers ?) 409
 	AP: 10
@@ -7935,7 +7935,7 @@ FlowerVariationOds data
 	AP: 70
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 86
+	AP:✅ 86
 -
 	theme: (Mult#2 Doll's Festival) 408
 	AP:✔ 10
@@ -8045,7 +8045,7 @@ FlowerVariationOds data
 	AP:✔ 15|12
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 86
+	AP:✅ 86
 -
 	theme: (Mult#2: Dumpling over flowers ?) 409
 	AP: 10
@@ -8152,7 +8152,7 @@ FlowerVariationOds data
 	AP: 70
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 86
+	AP:✅ 86
 -
 	theme: (Mult#2 Doll's Festival) 408
 	AP:✔ 10
@@ -8259,7 +8259,7 @@ FlowerVariationOds data
 	AP: 70
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 86
+	AP:✅ 86
 -
 	theme: (Mult#2 Doll's Festival) 408
 	AP:✔ 10
@@ -8366,7 +8366,7 @@ FlowerVariationOds data
 	AP: 70
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 86
+	AP:✅ 86
 -
 	theme: (Mult#2: Dumpling over flowers ?) 409
 	AP: 10
@@ -38144,7 +38144,7 @@ FlowerVariationOds data
 	AP: 15
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 98
+	AP:✅ 98
 -
 	theme: (Mult#2: Rabbit and eggs) 410
 	AP: 58
@@ -38238,7 +38238,7 @@ FlowerVariationOds data
 	AP: 5
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 98
+	AP:✅ 98
 -
 	theme: (Mult#2: Rabbit and eggs) 410
 	AP: 58
@@ -38332,7 +38332,7 @@ FlowerVariationOds data
 	AP:✔ 55
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 98
+	AP:✅ 98
 -
 	theme: (Mult#2: Devils out/Fort. in) 407
 	AP: 5
@@ -38420,7 +38420,7 @@ FlowerVariationOds data
 	AP:✔ 10
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 98
+	AP:✅ 98
 -
 	theme: (Mult#2: Rabbit and eggs) 410
 	AP: 58
@@ -38506,7 +38506,7 @@ FlowerVariationOds data
 	AP: 10
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 98
+	AP:✅ 98
 -
 	theme: (Mult#2: Rabbit and eggs) 410
 	AP: 58
@@ -52302,7 +52302,7 @@ FlowerVariationOds data
 	AP:✔ 50
 -
 	theme: (Mult#2: Happy holiday) 406
-	AP: 98
+	AP:✅ 98
 -
 	theme: (Mult#2: Rabbit and eggs) 410
 	AP: 58
