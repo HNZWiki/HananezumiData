@@ -16958,7 +16958,7 @@ FlowerVariationOds data
 	AP: 22
 -
 	theme: (Mult#1: winter red) 727
-	AP: 100
+	AP:✅ 100
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 48
@@ -17202,7 +17202,7 @@ FlowerVariationOds data
 	AP: 45
 -
 	theme: (Mult#1: winter red) 727
-	AP: 100
+	AP:✅ 100
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 10
@@ -17683,7 +17683,7 @@ FlowerVariationOds data
 	AP:✔ 21
 -
 	theme: (Mult#1: winter red) 727
-	AP: 80
+	AP:✅ 80
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 10
@@ -17904,7 +17904,7 @@ FlowerVariationOds data
 	AP: 3
 -
 	theme: (Mult#1: winter red) 727
-	AP: 78
+	AP:✅ 78
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 10
@@ -18098,7 +18098,7 @@ FlowerVariationOds data
 	AP:✔ 5
 -
 	theme: (Mult#1: winter red) 727
-	AP: 98
+	AP:✅ 98
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 49
@@ -18193,7 +18193,7 @@ FlowerVariationOds data
 	AP: 3
 -
 	theme: (Mult#1: winter red) 727
-	AP: 98
+	AP:✅ 98
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 10
@@ -29133,7 +29133,7 @@ FlowerVariationOds data
 	AP: 5
 -
 	theme: (Mult#1: winter red) 727
-	AP: 90
+	AP:✅ 90
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 45
@@ -29537,7 +29537,7 @@ FlowerVariationOds data
 	AP:✔ 99
 -
 	theme: (Mult#1: winter red) 727
-	AP: 90
+	AP:✅ 90
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 10
@@ -40198,7 +40198,7 @@ FlowerVariationOds data
 	AP: 63
 -
 	theme: (Mult#1: winter red) 727
-	AP: 80
+	AP:✅ 80
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 100
@@ -47806,7 +47806,7 @@ FlowerVariationOds data
 	AP: 22
 -
 	theme: (Mult#1: winter red) 727
-	AP: 100
+	AP:✅ 100
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 24
@@ -47932,7 +47932,7 @@ FlowerVariationOds data
 	AP: 21
 -
 	theme: (Mult#1: winter red) 727
-	AP: 100
+	AP:✅ 100
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 20
@@ -48130,7 +48130,7 @@ FlowerVariationOds data
 	AP: 8
 -
 	theme: (Mult#1: winter red) 727
-	AP: 80
+	AP:✅ 80
 -
 	theme: (Mult#1: winter pink) 728
 	AP: 49
@@ -53777,7 +53777,7 @@ FlowerVariationOds data
 	AP: 40
 -
 	theme: (Mult#1: winter red) 727
-	AP: 80
+	AP:✅ 80
 - 
 
 #534
